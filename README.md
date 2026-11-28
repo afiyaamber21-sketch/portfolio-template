@@ -1,61 +1,33 @@
-# Portfolio Template
+# Afiya Amber – Portfolio Website
 
-A clean, single-page developer portfolio. No frameworks, no build step — just HTML, CSS, and JavaScript with Tailwind CSS via CDN.
+A personal portfolio website, deployed with an automated CI/CD pipeline.
 
-## Features
+**Live site:** https://afiyaamber21-sketch.github.io/portfolio-template/
 
-- **Hero** — animated typing text, avatar, call-to-action buttons
-- **About** — personal description with animated skill progress bars
-- **Tech Stack** — technology icons with hover effects
-- **Projects** — auto-fetched from GitHub API (`api.github.com/users/{username}/repos`)
-- **Contact** — form (UI only) + social links
-- **Dark/Light theme** — dark by default, toggle with localStorage persistence
-- **Smooth scroll** — anchor-based navigation with scroll spy
-- **Fade-in animations** — Intersection Observer-powered reveal on scroll
-- **Fully responsive** — mobile-first design
+## About this project
 
-## Structure
+This is a static website built with HTML, CSS and JavaScript. I customized an open-source template with my own details and set up automatic deployment, so every change I push to GitHub goes live without any manual steps.
 
-```
-index.html          — main page
-css/style.css       — custom styles & CSS variables
-js/config.js        — all customization in one file
-js/app.js           — application logic
-README.md           — this file
-```
+## How deployment works
 
-## Quick Start
+1. I push a change to the `main` branch
+2. GitHub Actions runs the workflow in `.github/workflows/deploy.yml`
+3. The site is built and published to GitHub Pages
+4. The live site updates within a minute or two
 
-1. Clone the repo
-2. Edit `js/config.js` with your name, GitHub username, skills, and social links
-3. Open `index.html` in a browser — no build step needed
+## Tech used
 
-## Configuration
+- HTML, CSS, JavaScript
+- Git and GitHub
+- GitHub Actions (CI/CD)
+- GitHub Pages (hosting)
 
-All personalization lives in `js/config.js`:
+## What I learned
 
-| Key              | Description                                   |
-|------------------|-----------------------------------------------|
-| `name`           | Your display name                             |
-| `role`           | Your job title                                |
-| `avatarUrl`      | URL to your avatar image                      |
-| `githubUsername`  | GitHub username for fetching repositories     |
-| `hero`           | Hero section texts and CTA buttons            |
-| `about`          | About description and skills with levels      |
-| `techStack`      | Array of technologies with Devicon class names |
-| `projects`       | Max repos, sort order, fork exclusion         |
-| `contact`        | Email address                                 |
-| `socials`        | Social media links and icons                  |
-| `nav`            | Navigation menu items                         |
+- Forking and customizing an open-source project
+- Setting up a CI/CD pipeline with GitHub Actions
+- Deploying a static website for free
 
-## Tech Stack
+## Credits
 
-- HTML5 / CSS3 / Vanilla JavaScript
-- [Tailwind CSS](https://tailwindcss.com/) (CDN)
-- [Devicon](https://devicon.dev/) for technology icons
-- [Inter](https://fonts.google.com/specimen/Inter) font via Google Fonts
-- GitHub REST API for project data
-
-## License
-
-MIT
+Based on the open-source portfolio template by OctoPassik, used under the MIT License.
