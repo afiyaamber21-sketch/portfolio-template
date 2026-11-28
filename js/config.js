@@ -1,7 +1,7 @@
 const CONFIG = {
   // Personal info
-  name: "Afiya amber",
-  role: "Full-Stack Developer",
+  name: "Afiya Amber",
+  role: "Full-Stack Developer and Devops engineer",
   avatarUrl: "https://api.dicebear.com/7.x/avataaars/svg?seed=Alex",
   resumeUrl: "#",
 
